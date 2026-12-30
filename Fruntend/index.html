@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Management Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Student Management Dashboard</h1>
+
+    <div class="controls">
+      <button id="loadAllBtn" type="button">Load Students</button>
+      <button id="activeBtn" type="button">Active</button>
+      <button id="inactiveBtn" type="button">Inactive</button>
+      <div class="count-badge">Total Students: <strong id="totalCount">-</strong></div>
+    </div>
+
+    <p id="statusMessage" class="status" role="status"></p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Course</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="studentsBody">
+        <tr>
+          <td colspan="4" class="empty">Click "Load Students" to fetch records.</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
